@@ -4,20 +4,20 @@
 <text x="24" y="30" font-size="13" fill="#00ff41">$ git log --stat | top-languages --public</text>
 <text x="24" y="64" font-size="13" fill="#c9d1d9">JavaScript</text>
 <rect x="190" y="52" width="560" height="14" rx="7" fill="#161b22"/>
-<rect x="190" y="52" width="235" height="14" rx="7" fill="#f1e05a" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.0s both"/>
-<text x="768" y="64" font-size="13" fill="#00ff41">42.0%</text><text x="24" y="94" font-size="13" fill="#c9d1d9">Python</text>
+<rect x="190" y="52" width="223" height="14" rx="7" fill="#f1e05a" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.0s both"/>
+<text x="768" y="64" font-size="13" fill="#00ff41">39.9%</text><text x="24" y="94" font-size="13" fill="#c9d1d9">Python</text>
 <rect x="190" y="82" width="560" height="14" rx="7" fill="#161b22"/>
-<rect x="190" y="82" width="149" height="14" rx="7" fill="#3572A5" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.1s both"/>
-<text x="768" y="94" font-size="13" fill="#00ff41">26.7%</text><text x="24" y="124" font-size="13" fill="#c9d1d9">TypeScript</text>
+<rect x="190" y="82" width="148" height="14" rx="7" fill="#3572A5" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.1s both"/>
+<text x="768" y="94" font-size="13" fill="#00ff41">26.3%</text><text x="24" y="124" font-size="13" fill="#c9d1d9">TypeScript</text>
 <rect x="190" y="112" width="560" height="14" rx="7" fill="#161b22"/>
-<rect x="190" y="112" width="111" height="14" rx="7" fill="#3178C6" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.2s both"/>
-<text x="768" y="124" font-size="13" fill="#00ff41">19.9%</text><text x="24" y="154" font-size="13" fill="#c9d1d9">Go</text>
+<rect x="190" y="112" width="129" height="14" rx="7" fill="#3178C6" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.2s both"/>
+<text x="768" y="124" font-size="13" fill="#00ff41">23.0%</text><text x="24" y="154" font-size="13" fill="#c9d1d9">Go</text>
 <rect x="190" y="142" width="560" height="14" rx="7" fill="#161b22"/>
-<rect x="190" y="142" width="37" height="14" rx="7" fill="#00ADD8" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.3s both"/>
-<text x="768" y="154" font-size="13" fill="#00ff41">6.6%</text><text x="24" y="184" font-size="13" fill="#c9d1d9">C</text>
+<rect x="190" y="142" width="35" height="14" rx="7" fill="#00ADD8" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.3s both"/>
+<text x="768" y="154" font-size="13" fill="#00ff41">6.2%</text><text x="24" y="184" font-size="13" fill="#c9d1d9">C</text>
 <rect x="190" y="172" width="560" height="14" rx="7" fill="#161b22"/>
-<rect x="190" y="172" width="15" height="14" rx="7" fill="#555555" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.4s both"/>
-<text x="768" y="184" font-size="13" fill="#00ff41">2.7%</text><text x="24" y="214" font-size="13" fill="#c9d1d9">Astro</text>
+<rect x="190" y="172" width="14" height="14" rx="7" fill="#555555" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.4s both"/>
+<text x="768" y="184" font-size="13" fill="#00ff41">2.6%</text><text x="24" y="214" font-size="13" fill="#c9d1d9">Astro</text>
 <rect x="190" y="202" width="560" height="14" rx="7" fill="#161b22"/>
-<rect x="190" y="202" width="12" height="14" rx="7" fill="#8b949e" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.5s both"/>
-<text x="768" y="214" font-size="13" fill="#00ff41">2.1%</text></svg>
+<rect x="190" y="202" width="11" height="14" rx="7" fill="#8b949e" style="transform-origin:190px 0;animation:grow 1.2s ease-out 0.5s both"/>
+<text x="768" y="214" font-size="13" fill="#00ff41">2.0%</text></svg>
